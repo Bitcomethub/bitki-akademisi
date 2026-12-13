@@ -7467,6 +7467,94 @@
           "a": "Kullanılan bitki kısmı, ekstraksiyon yöntemi, oran bilgisi ve varsa marker bileşen hakkında açıklama istenebilir. Üreticinin analiz ve kalite kontrol süreçlerini paylaşıp paylaşmadığına bakmak da ürünü değerlendirmeye yardımcı olabilir."
         }
       ]
+    },
+    {
+      "slug": "bitkisel-takviye-etiketi-nasil-okunur",
+      "title": "Bitkisel Takviye Etiketi Nasıl Okunur?",
+      "question": "Bitkisel takviye etiketi nasıl okunur?",
+      "category": "Genel Bilgi",
+      "date": "2026-12-13",
+      "keyTakeaway": "Bitkisel takviye etiketi okunurken Latince bitki adı, kullanılan bitki kısmı, ekstrakt oranı, günlük miktar ve uyarılar bölümü sırasıyla kontrol edilmelidir. Bu beş bilgi, ürünün neyi içerdiğini ve nasıl kullanılacağını anlamaya yardımcı olabilir; miktar konusunda ürün etiketindeki ifade esastır ve sağlık sorunu olanlar uzmana danışmalıdır.",
+      "excerpt": "Latince adından uyarı notuna kadar, bitkisel takviye etiketindeki beş kritik bilgiyi doğru okumanın pratik yolu.",
+      "keywords": [
+        "takviye etiketi okuma",
+        "gıda takviyesi etiket",
+        "bitkisel ürün etiketi"
+      ],
+      "intro": [
+        "Market raflarında ya da internette karşınıza çıkan bitkisel takviyelerin etiketleri ilk bakışta karmaşık görünebilir. Oysa birkaç temel başlığı tanımak, ürünün içeriğini anlamayı belirgin biçimde kolaylaştırır.",
+        "Bu rehber gıda takviyesi etiketinde Latince adı, bitki kısmını, ekstrakt oranını, günlük miktarı ve uyarıları nasıl okuyacağınızı adım adım anlatır. Amaç ürün önermek değil, etiketi bilinçli okumanızı sağlamaktır."
+      ],
+      "sections": [
+        {
+          "heading": "Bitkisel takviye etiketinde Latince bitki adı neden önemlidir?",
+          "body": [
+            "Bitkisel takviye etiketinde Latince bitki adı, ürünün hangi türden elde edildiğini belirsizliğe yer bırakmadan gösteren bilgidir. Halk arasında kullanılan isimler bölgeden bölgeye değişebilir ve aynı yerel ad farklı bitkiler için kullanılabilir. Latince ad ise cins ve tür olmak üzere iki sözcükten oluşur ve uluslararası ortak bir dil sağlar.",
+            "Zerdeçal için Curcuma longa, zeytin yaprağı için Olea europaea gibi adların etikette yer alması beklenir. Latince ad hiç yazılmıyorsa ya da yalnızca 'bitki karışımı' gibi genel bir ifade varsa, içeriği doğrulamak güçleşir. Bu durumda üreticiden bilgi istemek makul bir adımdır."
+          ]
+        },
+        {
+          "heading": "Etiketteki bitki kısmı bilgisi neyi gösterir?",
+          "body": [
+            "Etiketteki bitki kısmı bilgisi, ürünün bitkinin yaprağından, kökünden, tohumundan, meyvesinden veya çiçekli üst kısmından hazırlandığını belirtir. Aynı bitkinin farklı kısımları farklı bileşen profillerine sahip olabilir; bu nedenle geleneksel kullanımlar da çoğunlukla belirli bir kısma dayanır.",
+            "Örneğin zerdeçalda genellikle kök sap (rizom), zeytinde ise yaprak kullanılır. Etikette yalnızca bitki adı yazıp kısmı belirtmeyen bir üründe hangi bölümün kullanıldığı anlaşılamaz. Bu bilgi, araştırmalarda incelenen bitki kısmı ile ürünün örtüşüp örtüşmediğini kontrol etmeye yardımcı olabilir."
+          ],
+          "list": [
+            "Yaprak: genellikle 'yaprak ekstraktı' ya da 'yaprak tozu' olarak yazılır",
+            "Kök veya kök sap: toprak altı kısımlar için kullanılan ifadedir",
+            "Tohum ve meyve: çekirdek, yağ ya da öz olarak belirtilebilir",
+            "Çiçekli üst kısım: bitkinin toprak üstü bölümlerini anlatır"
+          ]
+        },
+        {
+          "heading": "Ekstrakt oranı etikette ne anlama gelir?",
+          "body": [
+            "Ekstrakt oranı etikette, ürüne giren bitki ekstraktının ne kadar ham bitkiden elde edildiğini ya da belirli bir bileşenin hangi düzeyde standardize edildiğini anlatan ifadedir. Çoğunlukla 'bir sayı : 1' biçiminde yazılır ve ham bitkinin ekstrakta kıyasla kaç kat kullanıldığını gösterir. Bu, ekstraktın daha yoğun hazırlandığı anlamına gelebilir.",
+            "Standardize ekstrakt ifadesi ise belirli bir bileşenin sabit düzeyde tutulduğunu belirtir; ancak bu, tek başına ürünün daha etkili ya da daha güvenli olduğunu göstermez. Toz bitki ile ekstrakt aynı ölçüde alınmaz. Bu yüzden iki ürünü karşılaştırırken yalnızca toplam içerik değil, ekstrakt türü ve oranı da okunmalıdır. Ekstraksiyonda kullanılan çözücü (su, etanol gibi) belirtilmişse onu da not etmek faydalıdır."
+          ]
+        },
+        {
+          "heading": "Günlük miktar bilgisi nasıl yorumlanır?",
+          "body": [
+            "Günlük miktar bilgisi, üreticinin etiketinde bir porsiyon için belirttiği kullanım ölçüsüdür ve ürün etiketindeki miktar esastır ilkesiyle değerlendirilir. Etikette genellikle porsiyon büyüklüğü, günlük porsiyon sayısı ve bir porsiyondaki bitki ya da ekstrakt miktarı yer alır.",
+            "Dikkat edilecek nokta, 'porsiyon başına' ile 'kapsül başına' değerlerinin karıştırılmamasıdır. Etikette belirtilen miktarı kendi başınıza artırmak yerine, özel bir durum varsa hekim veya eczacıya danışmak daha doğrudur. Başka bir kaynakta okunan genel miktarlar sizin ürününüze uymayabilir."
+          ],
+          "list": [
+            "Porsiyon büyüklüğünü ve günlük porsiyon sayısını ayrı ayrı okuyun",
+            "Değerin kapsül, tablet ya da ölçek başına verildiğini kontrol edin",
+            "Etiketteki üst sınırı aşmamaya özen gösterin"
+          ]
+        },
+        {
+          "heading": "Etiketteki uyarılar bölümünde nelere dikkat edilmelidir?",
+          "body": [
+            "Etiketteki uyarılar bölümü, ürünü kimlerin dikkatle kullanması gerektiğini ve hangi durumlarda kullanımın bırakılabileceğini bildiren kısımdır. Gebelik, emzirme, çocuk kullanımı, kronik rahatsızlık ve düzenli ilaç kullanımı bu bölümde en sık yer alan başlıklardır.",
+            "Bazı bitkilerin geleneksel kullanımda belirli ilaçlarla birlikte dikkat gerektirebileceği düşünüldüğünden etkileşim notları önemlidir. Alerji bilgisi de gözden kaçmamalıdır; aynı familyadan bitkilere duyarlılığı olanlar bunu etiketten kontrol edebilir. İstenmeyen bir belirti görülürse kullanım bırakılıp sağlık profesyoneline başvurulmalıdır. Takviyeler dengeli ve çeşitli beslenmenin yerini tutmaz."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Etikette 'doğal' yazması ürünün güvenli olduğunu gösterir mi?",
+          "a": "Hayır; 'doğal' ifadesi tek başına güvenlilik ya da herkese uygunluk anlamına gelmez. Bitkisel ürünler de bazı kişilerde alerji veya ilaç etkileşimleri açısından dikkat gerektirebilir. İçerik, miktar ve uyarı bölümlerinin birlikte okunması önerilir."
+        },
+        {
+          "q": "Yardımcı maddeler etikette neden okunmalı?",
+          "a": "Kapsül kabuğu, dolgu maddesi, tatlandırıcı ve renklendirici gibi yardımcı maddeler etikette ayrıca listelenir. Gluten, laktoz, soya gibi alerjenlere duyarlı kişiler için bu liste önemlidir. Vegan ya da vejetaryen tercih edenler de kapsül yapısını buradan kontrol edebilir."
+        },
+        {
+          "q": "Etikette bilgi eksikse ne yapılmalı?",
+          "a": "Latince ad, bitki kısmı veya üretici bilgisi eksikse üreticinin iletişim kanallarından açıklama istenebilir. Yanıt alınamazsa daha eksiksiz etiketli bir ürün tercih etmek makul olabilir. Eczacı da etiketin yorumlanmasında yardımcı olabilir."
+        },
+        {
+          "q": "Birden fazla takviye kullanırken etiketlerde neyi karşılaştırmalıyım?",
+          "a": "Ürünlerin içerik listelerini yan yana koyup aynı bitkinin ya da benzer bileşenlerin tekrar edip etmediğine bakmak yararlıdır. Bu tür örtüşmeler toplam alımı artırabilir. Birden fazla ürün kullanmadan önce hekim veya eczacıya danışılması önerilir."
+        },
+        {
+          "q": "Son kullanma tarihi ve saklama koşulları etikette neden yer alır?",
+          "a": "Son kullanma tarihi ve saklama koşulları, takviyenin belirtilen kalitede kalabilmesi için gereken şartları gösterir. Genellikle serin, kuru ve ışıktan uzak saklama istenir; ancak ürün etiketindeki yönerge esastır. Son kullanma tarihi geçmiş ürünlerin kullanılmaması gerekir."
+        }
+      ]
     }
   ]
 }
