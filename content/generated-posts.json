@@ -7902,6 +7902,97 @@
           "a": "Verilmemelidir. Yaş, kilo, alerji öyküsü ve ilaç kullanımı çocuktan çocuğa farklıdır. Bir çocuk için uygun görülen ürün, kardeşi için uygun olmayabilir; her çocuk için ayrı değerlendirme gerekir."
         }
       ]
+    },
+    {
+      "slug": "ameliyat-oncesi-bitkisel-takviye",
+      "title": "Ameliyat Öncesi Bitkisel Takviye Ne Zaman Bırakılmalı?",
+      "question": "Ameliyat öncesi bitkisel takviyeler ne zaman bırakılmalıdır?",
+      "category": "Genel Bilgi",
+      "date": "2026-12-18",
+      "keyTakeaway": "Ameliyat öncesi bitkisel takviyelerin ne zaman bırakılacağı kişiye ve ürüne göre değişir; kaynaklarda sıkça birkaç gün ile yaklaşık iki hafta arasında bir çerçeve anılır. Kesin süreyi cerrahi ekip ve anestezi uzmanı belirler. Bazı bitkiler kanama ve ilaç etkileşimi açısından araştırmalarda incelendiğinden, takviyeler ameliyat planlanır planlanmaz hekime bildirilmelidir.",
+      "excerpt": "Ameliyat öncesi bitkisel takviyeler neden gündeme gelir, hangi süre çerçevesi anılır ve anesteziste ne söylenmelidir? Kısa rehber.",
+      "keywords": [
+        "ameliyat öncesi bitkisel",
+        "cerrahi bitkisel takviye",
+        "kanama riski bitki"
+      ],
+      "intro": [
+        "Bitkisel takviyeler kolayca bulunabildiği için birçok kişi bunları ilaç gibi düşünmez. Oysa planlı bir cerrahi öncesinde ekip, hastanın kullandığı her ürünü bilmek ister.",
+        "Bu rehber, ameliyat öncesi bitkisel takviyelerin neden gündeme geldiğini, sıkça anılan süre çerçevesini ve anesteziste neler söylenmesi gerektiğini genel bilgi düzeyinde özetler. Hekimin kişisel önerisinin yerine geçmez."
+      ],
+      "sections": [
+        {
+          "heading": "Ameliyat öncesi bitkisel takviyeler neden bırakılması gereken ürünler arasında anılır?",
+          "body": [
+            "Ameliyat öncesi bitkisel takviyelerin gündeme gelmesinin nedeni, bazı bitkilerin kanama eğilimi, kan basıncı, kan şekeri ya da anestezi ilaçlarıyla etkileşim bakımından araştırmalarda incelenmiş olmasıdır. Cerrahide kanamanın kontrolü ve anestezi ilaçlarının öngörülebilir etki göstermesi önemlidir; bu yüzden ekipler hastanın kullandığı ürünleri öğrenmek ister.",
+            "Bitkisel ürünlerin doğal kökenli olması, içerdikleri bileşenlerin vücutta etki gösterme ihtimalini ortadan kaldırmaz. Ayrıca takviyelerin içeriği ve bileşen miktarı üründen ürüne değişebilir. Bu belirsizlik de ihtiyatlı yaklaşımın gerekçelerinden biri olarak görülür."
+          ]
+        },
+        {
+          "heading": "Ameliyat öncesi bitkisel takviyeler için tipik süre çerçevesi nedir?",
+          "body": [
+            "Ameliyat öncesi bitkisel takviyeler için tipik süre çerçevesi, genel kaynaklarda çoğunlukla birkaç gün ile yaklaşık iki hafta arasında değişen bir aralık olarak anılır. Bu aralık bir kural değil, genel bir yaklaşımdır; bitkinin türüne, kullanım şekline, ameliyatın niteliğine ve hastanın kullandığı diğer ilaçlara göre farklılaşabilir.",
+            "Kesin gün sayısını cerrahi ekip ve anestezi uzmanı belirler. Bu nedenle takviyeler konusu, ameliyat tarihi netleştiği anda ön değerlendirme görüşmesinde ele alınmalıdır. Son güne bırakılan bir soru, hekime değerlendirme için yeterli zaman tanımayabilir. Ürün etiketindeki kullanım bilgisi ve miktar esas alınarak bilgi verilmelidir."
+          ]
+        },
+        {
+          "heading": "Kanama riski açısından hangi bitkiler daha sık sorgulanır?",
+          "body": [
+            "Kanama riski açısından sorgulanan bitkiler, geleneksel kullanımda ya da laboratuvar araştırmalarında kanın pıhtılaşma sürecine etkisi tartışılmış olan bitkilerdir. Aşağıdaki liste kapsamlı değildir ve bir bitkinin tehlikeli olduğu anlamına gelmez; yalnızca cerrahi öncesi görüşmelerde sıkça adı geçen örnekleri gösterir.",
+            "Listede olmayan bir bitki de hekimle paylaşılmalıdır. Karışım ürünlerde tek tek bitkiler yerine etiketteki tüm içerik listesi bildirilmelidir."
+          ],
+          "list": [
+            "Sarımsak: kanama ile ilgili tartışmalarda sık anılır.",
+            "Ginkgo: pıhtılaşma üzerindeki olası etkisi nedeniyle sorgulanır.",
+            "Zencefil ve zerdeçal: geleneksel kullanımda yaygındır, cerrahi öncesinde hekime bildirilmesi istenir.",
+            "Ginseng: kan şekeri ve kanama açısından incelenmiş bitkiler arasında yer alır.",
+            "Sarı kantaron: bazı ilaçlarla etkileşim ihtimali nedeniyle sıkça gündeme gelir."
+          ]
+        },
+        {
+          "heading": "Anesteziste bitkisel takviyeler hakkında ne söylenmelidir?",
+          "body": [
+            "Anesteziste bitkisel takviyeler hakkında söylenmesi gerekenler, ürünün adı, içeriği, kullanım sıklığı ve en son ne zaman alındığıdır. Anestezi uzmanı bu bilgilerle ilaç etkileşimi ve kanama ihtimalini birlikte değerlendirebilir. Ürün etiketindeki miktar esastır; hatırlamaya çalışmak yerine ambalajı ya da fotoğrafını yanınızda bulundurmak işi kolaylaştırır.",
+            "Bitkisel çaylar, yağlar, tozlar ve karışım ürünler de bu bilgiye dahildir. Bunları söylemek çekinilecek bir durum değil, güvenli planlamanın parçasıdır."
+          ],
+          "list": [
+            "Ürünün ticari adı ve etiketteki içerik listesi",
+            "Kullanım şekli ve ne kadar süredir kullanıldığı",
+            "Son kullanım zamanı",
+            "Kullanılan reçeteli ve reçetesiz diğer ilaçlar",
+            "Bilinen alerjiler ve geçirilmiş ameliyat öyküsü"
+          ]
+        },
+        {
+          "heading": "Acil ameliyatta bitkisel takviye kullanıldıysa ne yapılmalıdır?",
+          "body": [
+            "Acil ameliyatta bitkisel takviye kullanıldıysa en doğru adım, bunu mümkün olan en erken anda sağlık ekibine bildirmektir. Acil durumlarda bırakma süresi beklenemeyebilir; bu yüzden ekip, bilgiyi alarak kanama ve anestezi planını buna göre şekillendirir.",
+            "Hasta konuşamayacak durumdaysa yakınlarının ürün ambalajını ya da adını iletmesi yardımcı olabilir. Bilgi eksikliği, ekibin tahmin yürütmesine yol açar; açık bilgi ise daha güvenli bir değerlendirme için zemin sağlar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bitkisel takviyeyi kendi kararımla bırakmam yeterli mi?",
+          "a": "Bırakmak tek başına yeterli sayılmaz; bıraktığınızı ve ne zaman bıraktığınızı da ekibe söylemelisiniz. Süre ve gerekçe kişiye göre değişebileceğinden son karar cerrahi ekip ve anestezi uzmanıyla birlikte verilmelidir."
+        },
+        {
+          "q": "Bitkisel çaylar da takviye gibi değerlendirilir mi?",
+          "a": "Bitkisel çaylar da bitki içerdiği için ekibe bildirilmesi uygun olur. Çayın türü, ne sıklıkla içildiği ve karışım olup olmadığı hekimin değerlendirmesine yardımcı olabilir. Merak ettiğiniz çayı ameliyat öncesi görüşmede sorun."
+        },
+        {
+          "q": "Reçeteli ilaçlarımı da takviyelerle birlikte bırakmalı mıyım?",
+          "a": "Hayır, reçeteli ilaçlar hekime danışmadan bırakılmamalıdır. Bazı ilaçların ameliyat öncesi sürdürülmesi, bazılarının ise durdurulması gerekebilir. Bunu yalnızca sizi izleyen hekim ve cerrahi ekip belirler."
+        },
+        {
+          "q": "Vitamin ve mineral takviyeleri için de aynı bilgi geçerli mi?",
+          "a": "Vitamin ve mineral takviyeleri de ameliyat öncesi görüşmede söylenmelidir. Bazı ürünler bitkisel içerik barındırabilir ve karışım ürünlerde etiket listesi önem taşır. Hekim hangi ürünün sürdürüleceğine ya da durdurulacağına karar verir."
+        },
+        {
+          "q": "Ameliyattan sonra takviyeye ne zaman dönülebilir?",
+          "a": "Dönüş zamanı ameliyatın türüne, iyileşme sürecinin seyrine ve kullanılan ilaçlara göre değişir. Takviyeye yeniden başlamadan önce cerrahi ekibe danışmak ve ürün etiketindeki kullanım bilgisini esas almak daha güvenli bir yaklaşımdır."
+        }
+      ]
     }
   ]
 }
